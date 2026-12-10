@@ -14,6 +14,14 @@ My [SAP project notes](https://github.com/Cheditte/sap-project-notes/blob/main/R
 
 <table>
 <tr>
+  <td colspan="2" valign="top">
+    <p><strong>SAP HCM · SGK Vizite</strong></p>
+    <a href="https://github.com/Cheditte/abap-sgk-vizite/blob/main/WALKTHROUGH.md"><img src="https://raw.githubusercontent.com/Cheditte/abap-sgk-vizite/main/docs/img/vizite-cover.png" alt="Project cover showing how an SGK sick leave report relates to an SAP absence record." width="620"></a>
+    <p>HR teams can review sick leave reports from Türkiye’s Social Security Institution (SGK), compare them with SAP absence records and prepare employer notifications.</p>
+    <a href="https://github.com/Cheditte/abap-sgk-vizite/blob/main/WALKTHROUGH.md">Illustrated walkthrough</a> · <a href="https://github.com/Cheditte/abap-sgk-vizite">Source code</a>
+  </td>
+</tr>
+<tr>
   <td width="50%" valign="top">
     <a href="https://aliemrealtuntas.com/projects/rates/"><img src="assets/projects/rates.webp" alt="Daily exchange rates moving from the central bank list to SAP." width="420"></a>
     <p><strong>Central bank exchange rates</strong></p>
@@ -42,8 +50,6 @@ My [SAP project notes](https://github.com/Cheditte/sap-project-notes/blob/main/R
   </td>
 </tr>
 </table>
-
-For HR teams, I built [SGK Vizite](https://github.com/Cheditte/abap-sgk-vizite) to compare sick leave reports from Türkiye’s Social Security Institution with SAP absence records and prepare employer notifications.
 
 ## SAP integrations
 

@@ -14,6 +14,14 @@ Finans, depo, satın alma ve İK projelerinde üstlendiğim işleri [SAP proje n
 
 <table>
 <tr>
+  <td colspan="2" valign="top">
+    <p><strong>SAP HCM · SGK Vizite</strong></p>
+    <a href="https://github.com/Cheditte/abap-sgk-vizite/blob/main/WALKTHROUGH.tr.md"><img src="https://raw.githubusercontent.com/Cheditte/abap-sgk-vizite/main/docs/img/vizite-cover.png" alt="SGK istirahat raporunun SAP devamsızlık kaydıyla ilişkisini gösteren proje kapağı." width="620"></a>
+    <p>İK ekibi SGK istirahat raporlarını inceler, SAP’deki devamsızlık kayıtlarıyla karşılaştırır ve işveren bildirimini hazırlar.</p>
+    <a href="https://github.com/Cheditte/abap-sgk-vizite/blob/main/WALKTHROUGH.tr.md">Ekranlı rehber</a> · <a href="https://github.com/Cheditte/abap-sgk-vizite">Kaynak kodu</a>
+  </td>
+</tr>
+<tr>
   <td width="50%" valign="top">
     <a href="https://aliemrealtuntas.com/tr/projeler/rates/"><img src="assets/projects/rates.webp" alt="TCMB kur listesinden SAP kur tablosuna veri aktarımı." width="420"></a>
     <p><strong>TCMB döviz kurları</strong></p>
@@ -42,8 +50,6 @@ Finans, depo, satın alma ve İK projelerinde üstlendiğim işleri [SAP proje n
   </td>
 </tr>
 </table>
-
-İnsan kaynakları için [SGK Vizite](https://github.com/Cheditte/abap-sgk-vizite) projesi, SGK istirahat raporlarını SAP’deki devamsızlık kayıtlarıyla karşılaştırmak ve işveren bildirimini hazırlamak üzere geliştirildi.
 
 ## SAP entegrasyonları
 
