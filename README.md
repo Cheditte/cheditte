@@ -2,9 +2,13 @@
 
 [English](README.en.md) · [Portföy](https://aliemrealtuntas.com/) · [LinkedIn](https://www.linkedin.com/in/ali-emre-altuntas/)
 
-# SAP ABAP & Fiori/UI5 Geliştiricisi
+# Senior SAP ABAP Developer | SAP & AI Integration Consultant | SAP Fiori / SAPUI5 | SAP S/4HANA | FI, WM, HCM, PP
 
-Finans ekipleri için tahsilatların SAP FI’da muhasebeleştirilmesi, sahadaki ekipler için de ürünlerin el terminalinden takibi üzerine çalıştım. Burada geliştirdiğim araçları ve SAP’yi ekiplerin kullandığı uygulamalarla nasıl buluşturduğumu paylaşıyorum.
+2018’den beri SAP ERP ve S/4HANA için ABAP ve SAP Fiori/SAPUI5 ile uygulamalar geliştiriyorum. Finans ekipleri için çevrim içi tahsilatların SAP FI’da muhasebeleştirilmesini otomatikleştirdim. Depo çalışanları için el terminalinden raflar arasında stok aktarabilecekleri bir ekran geliştirdim. SAP PS ile Microsoft Project Server’ı birbirine bağlayarak proje takvimlerinin iki sistem arasında aktarılmasını sağladım.
+
+SAP projelerimde kod değişikliklerini gözden geçirmek, test senaryoları hazırlamak ve kurulum adımlarını belgelemek için yapay zekâ araçlarından yararlanıyorum.
+
+Finans, depo, satın alma ve İK projelerinde üstlendiğim işleri [SAP proje notlarında](https://github.com/Cheditte/sap-project-notes) anlattım.
 
 ## Açık kaynak projeler
 
@@ -38,6 +42,8 @@ Finans ekipleri için tahsilatların SAP FI’da muhasebeleştirilmesi, sahadaki
   </td>
 </tr>
 </table>
+
+İnsan kaynakları için [SGK Vizite](https://github.com/Cheditte/abap-sgk-vizite) projesi, SGK istirahat raporlarını SAP’deki devamsızlık kayıtlarıyla karşılaştırmak ve işveren bildirimini hazırlamak üzere geliştirildi.
 
 ## SAP entegrasyonları
 

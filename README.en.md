@@ -2,9 +2,13 @@
 
 [Türkçe](README.md) · [Portfolio](https://aliemrealtuntas.com/en/) · [LinkedIn](https://www.linkedin.com/in/ali-emre-altuntas/)
 
-# SAP ABAP & Fiori/UI5 Developer
+# Senior SAP ABAP Developer | SAP & AI Integration Consultant | SAP Fiori / SAPUI5 | SAP S/4HANA | FI, WM, HCM, PP
 
-My work ranges from posting payments in SAP FI for finance teams to building handheld product-tracking screens for people in the field. Here are the tools I’ve built and the ways I connect SAP to the applications teams use every day.
+Since 2018, I’ve built applications for SAP ERP and S/4HANA using ABAP and SAP Fiori/SAPUI5. I automated online payment posting in SAP FI for finance teams and built a handheld screen for warehouse staff to transfer stock between storage bins. I also connected SAP PS with Microsoft Project Server so project teams could exchange schedule data between the two systems.
+
+I use AI tools in my SAP projects to review code changes, design test cases and document setup steps.
+
+My [SAP project notes](https://github.com/Cheditte/sap-project-notes/blob/main/README.en.md) describe my work with finance, warehouse, purchasing and HR teams.
 
 ## Open-source projects
 
@@ -38,6 +42,8 @@ My work ranges from posting payments in SAP FI for finance teams to building han
   </td>
 </tr>
 </table>
+
+For HR teams, I built [SGK Vizite](https://github.com/Cheditte/abap-sgk-vizite) to compare sick leave reports from Türkiye’s Social Security Institution with SAP absence records and prepare employer notifications.
 
 ## SAP integrations
 
